@@ -1,0 +1,24 @@
+{
+  "columns": {
+    "recording_id": "recording_id",
+    "track_id": "track_id",
+    "time_s": "time_s",
+    "x_m": "x_m",
+    "y_m": "y_m",
+    "vx_mps": "vx_mps",
+    "vy_mps": "vy_mps",
+    "heading_rad": "heading_rad",
+    "length_m": "length_m",
+    "width_m": "width_m",
+    "ready": "ready",
+    "controller": "controller",
+    "dataset": "dataset"
+  },
+  "length_unit": "m",
+  "time_unit": "s",
+  "axis_order": "xy",
+  "y_sign": 1,
+  "position_reference": "center",
+  "heading_unit": "rad",
+  "state_origin": "causal_reconstructed"
+}

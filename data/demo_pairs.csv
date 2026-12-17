@@ -1,0 +1,7 @@
+﻿pair_id,recording_id,ego_id,target_id,scene,role,start_s,end_s,reference_s,onset_s,recovery_s,label,label_source,dataset,ego_controller,target_controller,original_sample_id
+US101_CF_control,US101_CF_control,1024,1021,CarFollowing,preceding_vehicle,-0.5,4.8,2.9,,,0,existing_trajectory_proxy,NGSIM,human,human,evolution-ngsim-trajectories-0805am-0820am-650-0
+US101_CF_urgent,US101_CF_urgent,647,639,CarFollowing,preceding_vehicle,-0.5,4.8,2.9,0.5,4.8,1,existing_trajectory_proxy,NGSIM,human,human,evolution-ngsim-trajectories-0805am-0820am-650-1
+US101_LC_control,US101_LC_control,563,561,LaneChange,target_front,-0.5,4.2,1.1,,,0,existing_trajectory_proxy,NGSIM,human,human,evolution-ngsim-trajectories-0750am-0805am-102-0
+US101_LC_urgent,US101_LC_urgent,2259,2256,LaneChange,target_front,-0.5,4.2,1.1,0.5,4.2,1,existing_trajectory_proxy,NGSIM,human,human,evolution-ngsim-trajectories-0750am-0805am-102-1
+US101_CI_control,US101_CI_control,1524,1519,FrontCutIn,incoming_vehicle,-0.5,4.0,0.8,,,0,existing_trajectory_proxy,NGSIM,human,human,evolution-ngsim-trajectories-0820am-0835am-92-0
+US101_CI_urgent,US101_CI_urgent,1078,1098,FrontCutIn,incoming_vehicle,-0.5,4.0,0.8,0.5,4.0,1,existing_trajectory_proxy,NGSIM,human,human,evolution-ngsim-trajectories-0820am-0835am-92-1

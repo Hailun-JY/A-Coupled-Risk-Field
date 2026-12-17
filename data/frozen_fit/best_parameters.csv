@@ -1,0 +1,2 @@
+horizon_s,weight_occupancy,weight_closing,weight_conflict,approach_center_mps,lateral_buffer_m,closing_range_m,conflict_safe_m,conflict_far_m,conflict_scale_m,search_stage,macro_AP,pair_win,AP_CarFollowing,AP_FrontCutIn,AP_LaneChange,selected,native_threshold,tuned_threshold,ttc_score_threshold,fit_site,fit_pairs
+3.4,2,4.5,2.5,0.5,0.9,30,3,14,1.4,closing_kernel,0.940543250603051,0.934453781512605,0.954741167706762,0.96172538938102,0.905163194721371,1,0.473223121781657,0.730756018007827,0.121091003612688,I-80,595

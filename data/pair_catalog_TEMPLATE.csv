@@ -1,0 +1,1 @@
+pair_id,recording_id,ego_id,target_id,scene,role,start_s,end_s,reference_s,onset_s,recovery_s,label,label_source,dataset,ego_controller,target_controller,original_sample_id

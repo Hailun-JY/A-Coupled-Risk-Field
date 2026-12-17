@@ -1,0 +1,13 @@
+{
+  "input": "F:\\datasets\\ndd_pipeline\\processed\\urgent_vehicle_interactions\\validation_samples_20261201T043323Z",
+  "output": "F:\\Macroscopic Quantitative Comparison of Autonomous Driving and Natural Driving Behavior Patterns\\Interactive_Risk_Lab_v13_test\\outputs\\matched_v13\\run_20261201_paired",
+  "n_pairs": 3751,
+  "n_following_pairs": 1800,
+  "n_frames": 165468,
+  "n_valid_frames": 164997,
+  "fit_site": "I-80",
+  "holdout_site": "US-101",
+  "n_tested_parameters": 872,
+  "I80_fit_AP": 0.94054325060305111,
+  "scoring_scope": "single_matched_vehicle_pair_with_no_road_edge"
+}
