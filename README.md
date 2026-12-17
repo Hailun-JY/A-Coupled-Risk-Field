@@ -23,7 +23,7 @@ The **coupled risk field (CRF)** represents these processes using vehicle geomet
 
 The repository considers **car-following (CF)**, **ego lane changing (LC)**, and **front-vehicle cut-in (CI)** interactions. The CI viewpoint treats the affected target-lane follower as the ego vehicle.
 
-![Spatial risk-field evolution for US-101 car-following, lane-change, and cut-in examples](outputs/real_fields/Overview_US101_20261215_095904_254.png)
+![Spatial risk-field evolution for US-101 car-following, lane-change, and cut-in examples](outputs/real_fields/Overview_US101_20261214_161828_560.png)
 
 *Examples of spatial risk-field evolution. Prediction horizons are extrapolations from the current observed states; they are distinct from the actual observation-time axis.*
 
