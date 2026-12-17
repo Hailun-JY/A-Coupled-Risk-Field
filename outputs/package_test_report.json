@@ -1,0 +1,18 @@
+{
+  "regression": {
+    "frames": 296,
+    "episodes": 6,
+    "archive_max_error": 7.0090426163016417E-6,
+    "reverse_flagged_frames": 28,
+    "passed": true
+  },
+  "interface": {
+    "identity_mapping": true,
+    "feet_front_axis_mapping": true,
+    "missing_frame_no_interpolation": true,
+    "screen_score_independent": true,
+    "passed": true
+  },
+  "csv_entry": true,
+  "player_slider": true
+}

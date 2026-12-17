@@ -1,0 +1,4 @@
+-r requirements.txt
+matplotlib>=3.7
+tables>=3.9
+tqdm>=4.65

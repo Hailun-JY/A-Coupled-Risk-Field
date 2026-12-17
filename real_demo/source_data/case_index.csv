@@ -1,0 +1,4 @@
+case_id,dataset,site,recording,scene,role,task,match_id,file,selection,available_states
+US101_CF,ngsim,US-101,trajectories-0805am-0820am,CarFollowing,preceding_vehicle,evolution,evolution-ngsim-trajectories-0805am-0820am-650,US101_CF.csv,existing_manuscript_case,True
+US101_LC,ngsim,US-101,trajectories-0750am-0805am,LaneChange,target_front,evolution,evolution-ngsim-trajectories-0750am-0805am-102,US101_LC.csv,existing_manuscript_case,True
+US101_CI,ngsim,US-101,trajectories-0820am-0835am,FrontCutIn,incoming_vehicle,evolution,evolution-ngsim-trajectories-0820am-0835am-92,US101_CI.csv,existing_manuscript_case,True

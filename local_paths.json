@@ -1,0 +1,5 @@
+{
+  "archiveRoot": "F:\\datasets\\ndd_pipeline\\processed\\urgent_vehicle_interactions\\validation_samples_20261201T043323Z",
+  "originalRun": "F:\\Macroscopic Quantitative Comparison of Autonomous Driving and Natural Driving Behavior Patterns\\Interactive_Risk_Lab_v13_test\\outputs\\matched_v13\\run_20261201_paired",
+  "note": "Only optional original validation uses these external paths; standalone demos do not."
+}
